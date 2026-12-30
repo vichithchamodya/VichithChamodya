@@ -120,7 +120,7 @@ hobbies: ["Coding", "Tech Research", "Problem Solving"]
     <img height="190em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VichithChamodya&layout=compact&theme=radical&hide_border=true" />
   </picture>
 
-  <!-- Streak Stats with theme support -->
+  <!-- streak stats with theme support -->
   <picture>
     <source 
       srcset="https://github-readme-streak-stats.herokuapp.com/?user=VichithChamodya&theme=radical&hide_border=true"
