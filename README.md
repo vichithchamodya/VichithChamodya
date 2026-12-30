@@ -107,7 +107,7 @@ hobbies: ["Coding", "Tech Research", "Problem Solving"]
 <br>
 
 <div align="center">
-  <!-- Top Languages with theme support -->
+  <!-- top languages with theme support -->
   <picture>
     <source 
       srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=VichithChamodya&layout=compact&theme=radical&hide_border=true"
